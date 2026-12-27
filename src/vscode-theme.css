@@ -1,0 +1,21 @@
+/* VS Code's colours for Rich Table. They are the editor's own variables, so light, dark and high contrast follow the
+ * user's theme with no code. Sizes and radii keep the package's defaults. */
+.rich-table-embed, .bt-cell-panel, .bt-host-notice {
+  --background-primary: var(--vscode-editor-background);
+  --background-secondary: var(--vscode-sideBar-background, var(--vscode-editor-background));
+  --background-modifier-border: var(--vscode-editorGroup-border, var(--vscode-panel-border, #8884));
+  --background-modifier-hover: var(--vscode-list-hoverBackground);
+  --background-modifier-error: var(--vscode-inputValidation-errorBackground, rgba(229, 72, 77, 0.15));
+  --text-normal: var(--vscode-editor-foreground);
+  --text-muted: var(--vscode-descriptionForeground);
+  --text-faint: var(--vscode-disabledForeground, var(--vscode-descriptionForeground));
+  --text-error: var(--vscode-errorForeground);
+  --text-warning: var(--vscode-editorWarning-foreground);
+  --text-on-accent: var(--vscode-button-foreground);
+  --interactive-accent: var(--vscode-button-background);
+  --interactive-accent-hover: var(--vscode-button-hoverBackground);
+  --link-color: var(--vscode-textLink-foreground);
+  --link-color-hover: var(--vscode-textLink-activeForeground);
+  --font-text: var(--vscode-font-family);
+  --font-monospace: var(--vscode-editor-font-family, monospace);
+}
